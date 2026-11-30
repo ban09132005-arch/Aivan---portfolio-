@@ -1,6 +1,3 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
-
 :root {
   --bg: #10130d;
   --surface: #191d14;
@@ -28,7 +25,7 @@ html {
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", system-ui, sans-serif;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
@@ -47,8 +44,6 @@ button {
   font: inherit;
 }
 
-/* CONTAINER */
-
 .container {
   width: min(1160px, 100% - 48px);
   margin-inline: auto;
@@ -60,7 +55,7 @@ button {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(16, 19, 13, .94);
+  background: rgba(16, 19, 13, .92);
   backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border);
 }
@@ -91,13 +86,13 @@ button {
 .nav-links a {
   font-size: 13px;
   font-weight: 600;
-  color: var(--accent);
-  transition: color .2s ease;
+  color: #83a94b;
+  transition: color .2s;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-  color: var(--pink);
+  color: #d6b64c;
 }
 
 .menu-btn {
@@ -145,7 +140,7 @@ section {
   color: var(--accent);
 }
 
-/* HERO SECTION */
+/* HERO */
 
 .hero {
   min-height: calc(100vh - 74px);
@@ -191,8 +186,6 @@ section {
   margin-bottom: 30px;
 }
 
-/* BUTTONS */
-
 .btn-row {
   display: flex;
   gap: 12px;
@@ -236,8 +229,6 @@ section {
   color: var(--accent);
 }
 
-/* SOCIAL LINKS */
-
 .social-links {
   display: flex;
   gap: 22px;
@@ -248,14 +239,13 @@ section {
   font-size: 13px;
   color: var(--muted);
   font-weight: 600;
-  transition: color .2s;
 }
 
 .social-links a:hover {
   color: var(--accent);
 }
 
-/* PROFILE PHOTO */
+/* PROFILE PICTURE */
 
 .hero-photo-wrap {
   position: relative;
@@ -281,7 +271,7 @@ section {
   border: 2px solid var(--glow);
   border-radius: 20px;
   box-shadow: 0 0 30px rgba(131, 169, 75, .24);
-  background: var(--surface);
+  background: #fff;
 }
 
 .photo-caption {
@@ -303,11 +293,11 @@ section {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--accent);
+  background: #83a94b;
   margin-right: 7px;
 }
 
-/* ABOUT ME - NIKO BELLIC BACKGROUND */
+/* ABOUT */
 
 .about-panel {
   display: grid;
@@ -317,32 +307,17 @@ section {
   padding: 42px;
   border: 1px solid var(--border);
   border-radius: 18px;
-  overflow: hidden;
-
-  background:
-    linear-gradient(
-      90deg,
-      rgba(10, 17, 9, .88),
-      rgba(10, 17, 9, .68)
-    ),
-    url("assets/niko-belic.jpg");
-
-  background-size: cover;
-  background-position: center 38%;
-  background-repeat: no-repeat;
-
-  box-shadow: 0 10px 35px rgba(0, 0, 0, .25);
+  background: linear-gradient(135deg, var(--surface), #202719);
 }
 
 .about-text h3 {
   font-size: 27px;
   margin-bottom: 17px;
-  color: var(--text);
 }
 
 .about-text p {
   font-size: 16px;
-  color: #d0d4c4;
+  color: var(--muted);
   line-height: 1.9;
 }
 
@@ -363,7 +338,7 @@ section {
   font-weight: 700;
   color: var(--accent);
   border: 1px solid rgba(131, 169, 75, .3);
-  background: rgba(131, 169, 75, .12);
+  background: rgba(131, 169, 75, .08);
   padding: 6px 11px;
   border-radius: 99px;
 }
@@ -371,9 +346,8 @@ section {
 .about-note {
   padding: 25px;
   border-radius: 13px;
-  background: rgba(15, 23, 12, .85);
-  border: 1px solid rgba(131, 169, 75, .35);
-  backdrop-filter: blur(5px);
+  background: #151b10;
+  border: 1px solid rgba(131, 169, 75, .25);
 }
 
 .note-label,
@@ -395,6 +369,94 @@ section {
   font-size: 13px;
   color: var(--muted);
   margin-top: 10px;
+}
+
+/* EDUCATION */
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.education-card {
+  position: relative;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: linear-gradient(145deg, var(--surface), #202719);
+  overflow: hidden;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: 0 10px 30px rgba(131, 169, 75, .12);
+}
+
+.education-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.education-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(131, 169, 75, .12);
+  border: 1px solid rgba(131, 169, 75, .25);
+  font-size: 23px;
+}
+
+.education-status {
+  padding: 6px 10px;
+  border-radius: 99px;
+  background: rgba(214, 182, 76, .1);
+  border: 1px solid rgba(214, 182, 76, .3);
+  color: #d6b64c;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-align: center;
+}
+
+.education-status.current {
+  background: rgba(131, 169, 75, .1);
+  border-color: rgba(131, 169, 75, .3);
+  color: var(--accent);
+}
+
+.education-year {
+  display: block;
+  color: #d6b64c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  margin-bottom: 10px;
+}
+
+.education-card h3 {
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.education-school {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.education-description {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
 }
 
 /* SKILLS */
@@ -661,7 +723,7 @@ section {
 
 .card-meta {
   display: block;
-  color: var(--pink);
+  color: #d6b64c;
   font-size: 11px;
   margin-top: 17px;
   font-weight: 700;
@@ -702,6 +764,12 @@ section {
   transform: scale(1.025);
 }
 
+.cert-thumb:focus-visible,
+.project-shot:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+
 .cert-body {
   padding: 23px;
 }
@@ -718,7 +786,7 @@ section {
 
 .cert-meta {
   margin-top: 13px;
-  color: var(--pink) !important;
+  color: #d6b64c !important;
 }
 
 /* DOCUMENTS */
@@ -890,7 +958,7 @@ dialog .close {
   cursor: pointer;
 }
 
-/* TABLET RESPONSIVENESS */
+/* TABLET */
 
 @media (max-width: 960px) {
   .nav-links {
@@ -922,7 +990,7 @@ dialog .close {
   }
 }
 
-/* MOBILE RESPONSIVENESS */
+/* MOBILE */
 
 @media (max-width: 760px) {
   section {
@@ -982,7 +1050,18 @@ dialog .close {
 
   .about-panel {
     padding: 25px;
-    background-position: center;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-card {
+    padding: 25px;
+  }
+
+  .education-card h3 {
+    font-size: 21px;
   }
 
   .skill-grid {
