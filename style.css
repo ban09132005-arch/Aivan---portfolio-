@@ -1,3 +1,4 @@
+
 :root {
   --bg: #10130d;
   --surface: #191d14;
@@ -79,12 +80,12 @@ button {
 
 .nav-links {
   display: flex;
-  gap: 23px;
+  gap: 18px;
   list-style: none;
 }
 
 .nav-links a {
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   color: #83a94b;
   transition: color .2s;
@@ -380,77 +381,78 @@ section {
 }
 
 .education-card {
-  position: relative;
   padding: 30px;
   border: 1px solid var(--border);
-  border-radius: 16px;
-  background: linear-gradient(145deg, var(--surface), #202719);
-  overflow: hidden;
-  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+  border-radius: 15px;
+  background: var(--surface);
+  transition: border-color .2s, transform .2s, box-shadow .2s;
 }
 
 .education-card:hover {
-  transform: translateY(-5px);
   border-color: var(--accent);
-  box-shadow: 0 10px 30px rgba(131, 169, 75, .12);
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(131, 169, 75, .08);
 }
 
 .education-top {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 12px;
-  margin-bottom: 28px;
+  margin-bottom: 25px;
 }
 
 .education-icon {
   display: grid;
   place-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
   background: rgba(131, 169, 75, .12);
-  border: 1px solid rgba(131, 169, 75, .25);
-  font-size: 23px;
+  border: 1px solid rgba(131, 169, 75, .3);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 800;
 }
 
 .education-status {
-  padding: 6px 10px;
-  border-radius: 99px;
-  background: rgba(214, 182, 76, .1);
-  border: 1px solid rgba(214, 182, 76, .3);
-  color: #d6b64c;
   font-size: 9px;
+  letter-spacing: .13em;
   font-weight: 800;
-  letter-spacing: .12em;
-  text-align: center;
+  color: var(--accent);
+  border: 1px solid rgba(131, 169, 75, .35);
+  background: rgba(131, 169, 75, .08);
+  border-radius: 99px;
+  padding: 6px 10px;
 }
 
 .education-status.current {
-  background: rgba(131, 169, 75, .1);
-  border-color: rgba(131, 169, 75, .3);
-  color: var(--accent);
+  color: #d6b64c;
+  border-color: rgba(214, 182, 76, .35);
+  background: rgba(214, 182, 76, .08);
 }
 
 .education-year {
-  display: block;
   color: #d6b64c;
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: .12em;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .education-card h3 {
   font-size: 23px;
-  margin-bottom: 8px;
+  margin-bottom: 5px;
 }
 
 .education-school {
   color: var(--accent);
+}
+
+.education-card h4 {
   font-size: 14px;
   font-weight: 700;
-  margin-bottom: 15px;
+  color: var(--accent);
+  margin-bottom: 14px;
 }
 
 .education-description {
@@ -877,11 +879,32 @@ section {
   text-align: left;
 }
 
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.contact-item .contact-label {
+  margin-bottom: 8px;
+}
+
 .email-link {
   font-size: 15px;
   font-weight: 700;
   color: var(--text);
   overflow-wrap: anywhere;
+  transition: color .2s;
+}
+
+.email-link:hover {
+  color: var(--accent);
 }
 
 .contact-panel .btn-row {
@@ -966,7 +989,7 @@ dialog .close {
   }
 
   .nav-links a {
-    font-size: 12px;
+    font-size: 11px;
   }
 
   .hero-grid {
@@ -1060,10 +1083,6 @@ dialog .close {
     padding: 25px;
   }
 
-  .education-card h3 {
-    font-size: 21px;
-  }
-
   .skill-grid {
     grid-template-columns: 1fr;
   }
@@ -1107,6 +1126,14 @@ dialog .close {
   .contact-panel {
     display: block;
     text-align: center;
+  }
+
+  .contact-details {
+    align-items: center;
+  }
+
+  .contact-item {
+    align-items: center;
   }
 
   .contact-panel .btn-row {
